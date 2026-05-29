@@ -48,7 +48,7 @@
       ]
     },
     "fit": {
-      "text": "A Fitt is what they called a section or chapter of a poem.",
+      "text": "A Fitt is what they called a section or chapter of a poem. This faërian drama has three, but only one is included in its entirety. After that, it's all prophecies upon prophecies, and rather dull ones.",
       "choices": [
         {
           "label": "Farewell, good fellow.",
@@ -248,7 +248,12 @@
     },
     "faerie-rade": {
       "text": "\"In the night afore Roodmass I had trysted with a neebor lass a Scots mile frae hame to talk anent buying braws i' the fair. We had nae sutten lang aneath the haw-buss till we heard the loud laugh of fowk riding, wi' the jingling o' bridles, and the clanking o' hoofs. We banged up, thinking they wad ride owre us. We kent nae but it was drunken fowk ridin' to the fair i' the forenight. We glowred roun' and roun', and sune saw it was the Fairie-fowks Rade. We cowred down till they passed by. A beam o' light was dancing owre them mair bonnie than moonshine: they were a' wee wee fowk wi' green scarfs on, but ane that rade foremost, and that ane was a good deal larger than the lave wi' bonnie lang hair, bun' about wi' a strap whilk glinted like stars. They rade on braw wee white naigs, wi' unco lang swooping tails, an' manes hung wi' whustles that the win' played on. This an' their tongue when they sang was like the soun' o' a far awa psalm. Marion an' me was in a brade lea fiel', where they came by us; a high hedge o' haw-trees keepit them frae gaun through Johnnie Corrie's corn, but they lap a' owre it like sparrows, and gallopt into a green know beyont it. We gaed i' the morning to look at the treddit corn; but the fient a hoof mark was there, nor a blade broken.\"",
-      "choices": []
+      "choices": [
+        {
+          "label": "Do you know much about Faerie?",
+          "next": "faerie"
+        }
+      ]
     },
     "why-no-giffy-tea": {
       "text": "Ask a chort for tea it'll bring you gasoline.",
@@ -278,6 +283,14 @@
     },
     "neodruidism": {
       "text": "Romanticism was all the rage in your 18th century, and the neodruids are part of that whole trend. They returned to tradition, though much of that tradition was their reconstruction based on the little they knew. But we the [[puck]] gave from time to time hints to steer them, and sometimes even right.",
+      "choices": []
+    },
+    "tolkien": {
+      "text": "The professor",
+      "choices": []
+    },
+    "faerie": {
+      "text": "It's three days travel, wading through rivers of blood and tears. \n\nSome say that there are four island cities there, each with its own prophet poet.",
       "choices": []
     }
   }
